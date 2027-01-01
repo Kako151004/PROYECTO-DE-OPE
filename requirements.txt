@@ -1,1 +1,6 @@
-hola
+streamlit
+sympy
+matplotlib
+numpy
+scipy
+fpdf2
