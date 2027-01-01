@@ -15,7 +15,7 @@ if "ListadeOperaciones" not in st.session_state:
     st.session_state.ListadeOperaciones = ["Filtración","Extracción","Separación","Liofilización","Evaporación"]
 # Filtración
 if "TipodeFiltración" not in st.session_state:
-    st.session_state.TipodeeFiltración = ["Presión Constante","Velocidad Constante"]
+    st.session_state.TipodeFiltración = ["Presión Constante","Velocidad Constante"]
 
 
 # Menu
