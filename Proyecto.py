@@ -1,0 +1,40 @@
+# Bibliotecas
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from scipy.stats import linregress
+import streamlit as st
+
+# Configuracion inical
+st.set_page_config(page_title = "Proyecto de operaciones unitarias")
+st.title("Proyecto de operaciones unitarias")
+st.write("Hola")
+
+# Historiales
+if "ListadeOperaciones" not in st.session_state:
+    st.session_state.ListadeOperaciones = ["Filtración","Extracción","Separación","Liofilización","Evaporación"]
+# Filtración
+if "TipodeFiltración" not in st.session_state:
+    st.session_state.TipodeeFiltración = ["Presión Constante","Velocidad Constante"]
+
+
+# Menu
+st.sidebar.header("Tipo de operación")
+operacion_base=st.sidebar.selectbox("Selecciona la operación",st.session_state.ListadeOperaciones)
+if operacion_base == "Filtración":
+    st.info(f"Modulo de {operacion_base} seleccionado")
+    a=1
+elif operacion_base == "Extracción":
+    # Extracción
+    a=2
+elif operacion_base == "Separación":
+    # Separación
+    a =3
+elif operacion_base == "Liofilización":
+    # Liofilización
+    a = 4
+elif operacion_base == "Evaporación":
+    # Evaporación
+    a = 5
+else:
+    st.info("Seleccion una operacion para registrar los datos")
