@@ -28,14 +28,19 @@ if operacion_base == "Filtración":
 elif operacion_base == "Extracción":
     # Extracción
     a=2
+    st.info(f"Modulo de {operacion_base} seleccionado")
+    
 elif operacion_base == "Separación":
     # Separación
     a =3
+    st.info(f"Modulo de {operacion_base} seleccionado")
 elif operacion_base == "Liofilización":
     # Liofilización
     a = 4
+    st.info(f"Modulo de {operacion_base} seleccionado")
 elif operacion_base == "Evaporación":
     # Evaporación
     a = 5
+    st.info(f"Modulo de {operacion_base} seleccionado")
 else:
     st.info("Seleccion una operacion para registrar los datos")
