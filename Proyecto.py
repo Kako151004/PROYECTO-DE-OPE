@@ -23,8 +23,10 @@ st.sidebar.header("Tipo de operación")
 operacion_base=st.sidebar.selectbox("Selecciona la operación",st.session_state.ListadeOperaciones)
 if operacion_base == "Filtración":
     filtracion_base = st.sidebar.selectbox("Selecciona el tipo de filtración", st.session_state.TipodeFiltración)
-    st.info(f"Modulo de {operacion_base} {filtracion_base} seleccionado")
-    a=1
+    if filtracion_base == "Presión Constante":
+        st.info(f"Modulo de {operacion_base} {filtracion_base} seleccionado")
+    else:
+        st.info(f"Modulo de {operacion_base} {filtracion_base} seleccionado")
 elif operacion_base == "Extracción":
     # Extracción
     a=2
